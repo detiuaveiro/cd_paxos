@@ -222,7 +222,7 @@ suite (including live UDP checks), checks types and saves the test report.
 Tests manage their own agents and hub; no background demo is started by CI.
 The student skeleton is expected to fail evaluation until the TODOs are complete.
 
-Assignment checks validate `NMEC.txt` (two five-digit student numbers separated
+Assignment checks validate `NMEC.txt` (two five- or six-digit student numbers separated
 by a hyphen) and submit Python source to `https://moss.av.it.pt/guiao4/upload`.
 A daily/manual workflow compares test checksums with the same service's
 `/md5sum` endpoint. The solved repository additionally publishes reference
